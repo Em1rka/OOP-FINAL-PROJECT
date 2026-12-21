@@ -1,0 +1,17 @@
+/target/
+/data/
+/node_modules/
+/.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.env
+*.log
+*.mv.db
+*.trace.db
+/tmp/
+/docs/
+/output/pdf/
+Final Project Assignment.pdf

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Denta - Запись на приём</title>
+  <link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#book"><img src="/images/logo.svg" alt="" width="42" height="42">Denta</a>
+      <nav aria-label="Навигация"></nav>
+      <div class="account flex items-center"></div>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <p class="py-12 text-center">Загружаем расписание…</p>
+    <noscript>Для записи на приём включите JavaScript в браузере.</noscript>
+  </main>
+  <footer class="wrap flex flex-wrap items-center justify-between gap-3">
+    <span>© Denta · Учебная клиника</span>
+    <span class="inline-flex items-center gap-2"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#clock"/></svg>Бишкек · Ежедневно с 09:00 до 19:00</span>
+    <button data-action="staff" class="link">Для сотрудников</button>
+  </footer>
+  <dialog aria-labelledby="dialog-title"></dialog>
+  <div role="status" id="toast" hidden></div>
+</body>
+</html>
